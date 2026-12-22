@@ -1,3 +1,10 @@
+## Fork 同步记录 · 2026-12-22
+
+- 同步前的 Fork 提交为 [`6d2bb9c2a0c9cead7588eef5a1f0bcf08a376243`](https://github.com/MixedRealityToolkit/MixedRealityToolkit-Unity/commit/6d2bb9c2a0c9cead7588eef5a1f0bcf08a376243)。
+- 当前基于正式发布版 core-v3.3.0，对应提交为 [`5b9fdefaecd47849298efca7ca210ee91ad97560`](https://github.com/MixedRealityToolkit/MixedRealityToolkit-Unity/commit/5b9fdefaecd47849298efca7ca210ee91ad97560)。
+
+----
+
 # Mixed Reality Toolkit for Unity
 
 ![Mixed Reality Toolkit](./Images/MRTK_Unity_header.png)
